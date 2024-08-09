@@ -1,6 +1,6 @@
 This document provides information on how to build and execute the Quarter examples:
 
-* HelloCone - A simple SoWin ExaminerViewer displaying a cone
+* HelloCone - A simple Quarter viewer displaying a cone
 
 # HelloCone Example
 
